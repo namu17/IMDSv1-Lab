@@ -1,0 +1,4 @@
+region = "ap-northeast-2"
+project = "imdsv1-lab"
+environment = "dev"
+allowed_cidr = ""
