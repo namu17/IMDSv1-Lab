@@ -1,4 +1,4 @@
-region = "ap-northeast-2"
-project = "imdsv1-lab"
-environment = "dev"
-allowed_cidr = ""
+region       = "ap-northeast-2"
+project      = "imdsv1-lab"
+environment  = "dev"
+allowed_cidr = "본인의 IP"

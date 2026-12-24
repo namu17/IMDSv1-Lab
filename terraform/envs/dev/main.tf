@@ -14,5 +14,6 @@ module "ec2" {
   subnet_id             = module.vpc.public_subnet_id
   vpc_id                = module.vpc.vpc_id
   instance_profile_name = module.iam.instance_profile_name
+  http_tokens           = var.http_tokens
   allowed_cidr          = var.allowed_cidr
 }

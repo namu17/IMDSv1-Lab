@@ -16,6 +16,12 @@ variable "environment" {
   default     = "dev"
 }
 
+variable "http_tokens" {
+  description = "IMDS token mode"
+  type        = string
+  default     = "optional"
+}
+
 variable "allowed_cidr" {
   description = "CIDR allowed to reach the app"
   type        = string
